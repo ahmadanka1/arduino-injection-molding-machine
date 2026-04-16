@@ -158,7 +158,7 @@ Arduino UNO (GND) ─── Arduino Mega (GND)
 
 ## 👥 Contributors
 
-- **Ahmad Anka** — [github.com/ahmadanka1](https://github.com/ahmadanka1) — Arduino programming, circuit design, system integration
+- **Ahmad Anka** — [github.com/ahmadanka1](https://github.com/ahmadanka1) — Arduino programming, circuit design, system integration, and co-led the mechanical design and fabrication of machine components.
 - **Ahmad Ayyash**  — Physical machine design, metal fabrication, gearbox and injector mechanism
 
 *Supervised by Dr. Bilal Ghazal — Lebanese University, Department of Computer Science, June 2024*

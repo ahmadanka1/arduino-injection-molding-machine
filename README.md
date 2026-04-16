@@ -125,7 +125,7 @@ Arduino UNO (GND) ─── Arduino Mega (GND)
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/arduino-injection-molding-machine.git
+   git clone https://github.com/ahmadanka1/arduino-injection-molding-machine.git
    ```
 
 2. **Upload `master.ino`** to the **Arduino UNO** (control unit)
@@ -158,8 +158,8 @@ Arduino UNO (GND) ─── Arduino Mega (GND)
 
 ## 👥 Contributors
 
-- **Ahmad Anka** — [github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME) — Arduino programming, circuit design, system integration
-- **Ahmad Ayyash** — [github.com/AYYASH_USERNAME](https://github.com/AYYASH_USERNAME) — Physical machine design, metal fabrication, gearbox and injector mechanism
+- **Ahmad Anka** — [github.com/ahmadanka1](https://github.com/ahmadanka1) — Arduino programming, circuit design, system integration
+- **Ahmad Ayyash**  — Physical machine design, metal fabrication, gearbox and injector mechanism
 
 *Supervised by Dr. Bilal Ghazal — Lebanese University, Department of Computer Science, June 2024*
 
